@@ -1,8 +1,11 @@
 # cornucopia
 
-A Wayland desktop made of small pieces: a window manager forked from dwl, a launcher and
-configurer, a status bar, and one app for files, text and images. The apps are sc2 programs,
-text first, with real images placed on the text grid. Everything reads one config format.
+A Linux desktop environment on Wayland, made of small pieces: oranger, a tabbed window manager
+forked from dwl; figer, a launcher and configurer; currant, the status bar; and pearuser, one app
+for files, text and images. The apps are sc2 programs, text first, with real images placed on the
+text grid. Everything reads one config format.
+
+**[cornucopia.paths.place](https://cornucopia.paths.place)** has screenshots and what each piece does.
 
 It is not released yet. Some pieces still carry the project's earlier name, fig.
 
